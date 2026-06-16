@@ -23,4 +23,8 @@ python3 -m http.server 8765
 
 ## GitHub Pages
 
-站点部署在 `main` 分支根目录，推送后自动更新。
+推送 `main` 分支后，GitHub Actions 会自动部署静态站点。
+
+**线上地址：** [https://amykong0210.github.io/26COND_Bondly_website_demo/](https://amykong0210.github.io/26COND_Bondly_website_demo/)
+
+首次需在仓库 **Settings → Pages → Build and deployment** 中，将 Source 设为 **GitHub Actions**。
